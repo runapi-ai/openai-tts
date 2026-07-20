@@ -1,0 +1,10 @@
+{
+  "name": "openai-tts",
+  "version": "0.1.0",
+  "description": "RunAPI OpenAI TTS skill for speech generation across coding agents",
+  "skills": [
+    {
+      "path": "skills/openai-tts/SKILL.md"
+    }
+  ]
+}
